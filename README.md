@@ -2,7 +2,7 @@
 
 A real-time pose detection application that uses machine learning to analyze and provide feedback on wrestling stances. Built with TensorFlow.js and Teachable Machine.
 
-Play around with it [here!](https://tarmacjupiter.github.io/wrestling-coach/)
+Play around with it [here!](https://brandgr1m.github.io/wrestling-coach/)
 
 ## Setup
 
